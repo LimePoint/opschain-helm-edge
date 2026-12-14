@@ -2,8 +2,8 @@ apiVersion: v1
 entries:
   opschain:
   - apiVersion: v2
-    appVersion: 2026.12.13
-    created: "2026-12-13T12:50:37.31902432Z"
+    appVersion: 2026.12.14
+    created: "2026-12-14T23:58:15.190906277Z"
     dependencies:
     - name: kong
       repository: https://charts.konghq.com
@@ -19,11 +19,11 @@ entries:
       repository: https://stakater.github.io/stakater-charts
       version: 2.2.14
     description: Opschain Helm Chart
-    digest: 6416cd0bc1f71bc4f85b3e70b5b3c064359273716f4ffb6d8eda4fb1968af445
+    digest: 4cb669d5488015a57d6b154515a28193f433cdbe48aea5d907de2dcffc932f8f
     home: https://opschain.io
     name: opschain
     type: application
     urls:
-    - https://limepoint.github.io/opschain-helm-edge/opschain-2026.12.13.tgz
-    version: 2026.12.13
-generated: "2026-12-13T12:50:37.290487029Z"
+    - https://limepoint.github.io/opschain-helm-edge/opschain-2026.12.14.tgz
+    version: 2026.12.14
+generated: "2026-12-14T23:58:15.159896212Z"
